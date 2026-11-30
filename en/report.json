@@ -1,0 +1,84 @@
+{
+  "above": "Know your margin",
+  "description": "The job cost report in IxSoul: job {job} as quoted against the job as it ran, cause by cause. Margin {quoted} as quoted and {ran} as it ran: {lost} points lost to {count} causes, each with an owner.",
+  "fine": "An example with made-up figures. In IxSoul this report will be live for every running job, every plant and every part.",
+  "app": {
+    "search": "Go to… a screen",
+    "userInitial": "M",
+    "userName": "Mac",
+    "path": "Production › Reports › Job Cost: Actual vs Quoted",
+    "title": "Job {job} · Actual Against Quoted, By Cause",
+    "job": "J-24152",
+    "subtitle": "25,000 cartons CB-2210 (5-ply RSC) · ₹11.5 lakh",
+    "assignOwner": "Assign an Owner",
+    "print": "Print",
+    "marginAsQuoted": "Margin As Quoted",
+    "marginAsItRuns": "Margin As It Runs",
+    "marginLost": "Margin Lost",
+    "pointsBelow": "{points} points below the quote",
+    "causesFound": "{found} of {all} causes found",
+    "allFound": "{all} causes, each with an owner",
+    "open": "Open"
+  },
+  "columns": {
+    "cause": "Cause",
+    "asQuoted": "As Quoted",
+    "asItRan": "As It Ran",
+    "foundAt": "Where IxSoul Found It",
+    "pointsLost": "Points Lost",
+    "rupeesLost": "₹ Lost",
+    "owner": "Owner",
+    "status": "Status"
+  },
+  "beats": {
+    "asQuoted": "As quoted",
+    "asQuotedLine": "Job {job} is quoted at {margin}. Then the job runs.",
+    "gap": "Gap {number} · {name}",
+    "asItRan": "As it ran",
+    "asItRanLine": "The job earned {margin}. IxSoul will show each gap on the day it opens, not at month end, so that it can still be closed."
+  },
+  "gaps": {
+    "materialPrice": {
+      "quoted": "₹38.50 a kg",
+      "ran": "₹40.20 a kg",
+      "found": "PO-1176 · 17 Oct",
+      "owner": "Purchase Head",
+      "say": "Material was bought at ₹40.20 a kg. The quote assumed ₹38.50."
+    },
+    "materialUsage": {
+      "quoted": "4.0%",
+      "ran": "5.2%",
+      "found": "Corrugator C-01 · Shift B · 27 Oct",
+      "owner": "Plant Manager",
+      "say": "Board and trim waste ran 5.2% against 4.0% allowed, most of it on the second shift."
+    },
+    "plantRunningCost": {
+      "quoted": "2 hours idle allowed",
+      "ran": "7 hours idle",
+      "found": "2 breakdowns · feed rollers, PS-03",
+      "owner": "Plant Manager",
+      "say": "Two breakdowns of the printer-slotter's feed rollers. The machine stood idle for seven hours where two were allowed, and its cost kept running."
+    },
+    "manHours": {
+      "quoted": "None",
+      "ran": "4 hours · 6 people",
+      "found": "Production entry · 28 Oct",
+      "owner": "Plant Manager",
+      "say": "Four hours of overtime on the 28th to catch up, booked to this job."
+    },
+    "freight": {
+      "quoted": "1 trip",
+      "ran": "2 trips",
+      "found": "Part load · 31 Oct",
+      "owner": "Sales Head",
+      "say": "A part load meant a second trip that the quote never carried."
+    },
+    "rejection": {
+      "quoted": "0.5%",
+      "ran": "1 lot returned",
+      "found": "Debit note DN-0412 · print smudge",
+      "owner": "Plant Manager",
+      "say": "One lot came back for print smudge, and the customer raised a debit note."
+    }
+  }
+}

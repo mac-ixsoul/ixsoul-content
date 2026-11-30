@@ -1,0 +1,34 @@
+# The words' first check, run on every pull request and on every push to "main".
+# Once the rule set on "main" requires this check by name, GitHub refuses a
+# merge while it is red. The full check is the website's, which runs on the pull
+# request Dependabot opens there for each new version of these words.
+#
+# Read-only rights, no secret, every action pinned to a full commit fingerprint.
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # actions/checkout v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      # actions/setup-node v7.1.0
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: .nvmrc
+
+      - name: Check the repository holds only the words, each file read
+        run: node scripts/check.mjs

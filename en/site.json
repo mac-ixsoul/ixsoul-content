@@ -1,0 +1,103 @@
+{
+  "name": "IxSoul",
+  "bar": {
+    "mainMenus": "Main",
+    "menu": "Menu",
+    "close": "Close",
+    "skipToContent": "Skip to content",
+    "signIn": "Sign in",
+    "registerInterest": "Register interest"
+  },
+  "menus": {
+    "erp": "IxSoul ERP",
+    "design": "IxSoul Design",
+    "industries": "Industries",
+    "howItWorks": "How it works",
+    "company": "Company",
+    "legal": "Legal"
+  },
+  "destinations": {
+    "home": "IxSoul",
+    "erp": "Overview",
+    "businessCockpit": "Business Cockpit",
+    "marketingAndSales": "Marketing and Sales",
+    "purchase": "Purchase",
+    "inventoryAndStores": "Inventory and Stores",
+    "production": "Production",
+    "quality": "Quality",
+    "financeAndAccounts": "Finance and Accounts",
+    "invoicing": "Invoicing",
+    "hrms": "HRMS",
+    "design": "Overview",
+    "sevenSteps": "The seven steps",
+    "packagingSimulation": "Packaging Simulation",
+    "film": "The film",
+    "handover": "What it hands over to the ERP",
+    "whatIsComing": "What is coming",
+    "automotiveParts": "Automotive Parts",
+    "machining": "Machining",
+    "plasticMoulding": "Plastic Moulding",
+    "packaging": "Packaging",
+    "margin": "Where the margin goes",
+    "pointWorth": "What a point is worth",
+    "oneJob": "One job, many hands, multiple operations",
+    "screensByRole": "Screens by role",
+    "builtToday": "Built today",
+    "howYouStart": "How you start",
+    "questions": "Questions",
+    "trust": "Trust and security",
+    "pricing": "Pricing",
+    "contact": "Contact us",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "accessibility": "Accessibility",
+    "reportSecurity": "Report a security problem"
+  },
+  "footer": {
+    "siteLinks": "Site links",
+    "closingLine": "© 2027 IxSoul Technologies"
+  },
+  "tags": {
+    "coming": "Coming"
+  },
+  "units": {
+    "lakh": "lakh",
+    "crore": "crore",
+    "excludingGst": "Excluding GST"
+  },
+  "months": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "monthsInFull": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "home": {
+    "description": "IxSoul, for manufacturers."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to IxSoul"
+  }
+}

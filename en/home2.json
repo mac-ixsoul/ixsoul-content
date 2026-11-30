@@ -1,0 +1,322 @@
+{
+  "oneJob": {
+    "above": "One job, many hands, multiple operations",
+    "heading": "One job. Many hands. One record.",
+    "line": "Many hands touch an order before it is paid. In IxSoul each one will work on the same record, and each will leave a document the next one starts from.",
+    "job": "Job J-24152",
+    "cardNumber": "{number} / {all} · {who}",
+    "cardLeaves": "Leaves {what}",
+    "steps": {
+      "design": {
+        "name": "Design",
+        "who": "Designer",
+        "leaves": "the frozen design",
+        "what": "The product and its packing will be drawn, weighed and frozen under a part number."
+      },
+      "quote": {
+        "name": "Quote",
+        "who": "Sales Head",
+        "leaves": "the quotation, with its margin",
+        "what": "Costed from your own machines, material and waste: the margin will be known before the price is sent."
+      },
+      "order": {
+        "name": "Order",
+        "who": "Sales Head",
+        "leaves": "the sales order",
+        "what": "The sales order will be raised against the quote, with the credit limit and the margin floor checked."
+      },
+      "purchase": {
+        "name": "Purchase",
+        "who": "Purchase Head",
+        "leaves": "the purchase order and the receipt note",
+        "what": "Material will be ordered, approved by value limit, and matched three ways on receipt."
+      },
+      "store": {
+        "name": "Store",
+        "who": "Stores In-charge",
+        "leaves": "the issue to the job",
+        "what": "Material will be received, put away and issued to the job by scan, oldest first."
+      },
+      "production": {
+        "name": "Production",
+        "who": "Supervisor",
+        "leaves": "the job card",
+        "what": "Each shift will be entered from a phone, with downtime and waste recorded by cause."
+      },
+      "dispatch": {
+        "name": "Dispatch",
+        "who": "Logistics",
+        "leaves": "the delivery challan",
+        "what": "The load will be planned and will leave with its packing list, delivery challan and e-way bill."
+      },
+      "invoice": {
+        "name": "Invoice",
+        "who": "Accountant",
+        "leaves": "the tax invoice",
+        "what": "The GST tax invoice will be raised and posted to the books in the same step."
+      },
+      "deliveryReceipt": {
+        "name": "Delivery Receipt",
+        "who": "Customer",
+        "leaves": "the signed receipt",
+        "what": "The customer will sign for the goods, and the order will be closed."
+      },
+      "payment": {
+        "name": "Payment",
+        "who": "Accountant",
+        "leaves": "the margin of the job, by cause",
+        "what": "The payment will be matched to the bank statement, and the job will show its true margin."
+      }
+    }
+  },
+  "products": {
+    "above": "Products",
+    "heading": "Run the factory. Design what it makes.",
+    "line": "IxSoul ERP and IxSoul Design. Each will work alone. Together they will share one record.",
+    "erp": {
+      "title": "IxSoul ERP",
+      "heading": "The whole factory in one system.",
+      "line": "Every desk will do its own work and leave one document. All of it will land in one record, so the margin of every job is known while the job is running.",
+      "seeEveryModule": "See every module",
+      "desks": {
+        "design": {
+          "name": "Design",
+          "leaves": "the frozen design"
+        },
+        "sales": {
+          "name": "Sales",
+          "leaves": "the quotation and the order"
+        },
+        "purchase": {
+          "name": "Purchase",
+          "leaves": "the purchase order"
+        },
+        "stores": {
+          "name": "Stores",
+          "leaves": "the issue to the job"
+        },
+        "production": {
+          "name": "Production",
+          "leaves": "the job card"
+        },
+        "quality": {
+          "name": "Quality",
+          "leaves": "the test report"
+        },
+        "dispatch": {
+          "name": "Dispatch",
+          "leaves": "the delivery challan"
+        },
+        "accounts": {
+          "name": "Accounts",
+          "leaves": "the invoice and the payment"
+        }
+      },
+      "deskLeaves": "leaves {what}",
+      "band": [
+        "One record. One set of books.",
+        "The margin of every job will be live."
+      ]
+    },
+    "design": {
+      "title": "IxSoul Design",
+      "heading": "Start with the part. End with a packed job, ready to make.",
+      "line": "Start from your part's size. Its packing is designed round it, checked for fit, and frozen before the part itself is made. Its weights go straight to the quote.",
+      "learnMore": "Learn more",
+      "steps": {
+        "yourPart": "Your part",
+        "insertsRoundIt": "Inserts round it",
+        "theBox": "The box",
+        "packPattern": "Pack pattern",
+        "pallet": "Pallet",
+        "container": "Container",
+        "readyToMake": "Ready to make"
+      },
+      "firstStepNote": "By its size today. Its own 3D shape: coming.",
+      "filmDescription": "A 38-second film without sound: a part is measured, packed with inserts in its box, and the boxes are laid out on a pallet and in a container.",
+      "filmNote": "The film shows the pallet and the container as they are planned. Both are marked Coming.",
+      "partCaption": "The part itself",
+      "partInPackingCaption": "The part in its packing",
+      "outputs": {
+        "drawingSheet": {
+          "name": "The drawing sheet",
+          "line": "For your customer, drawn from the same design."
+        },
+        "weights": {
+          "name": "The weights",
+          "line": "Sheet, net and scrap, per box and per thousand boxes."
+        },
+        "readsDrawing": {
+          "name": "Reads your part's drawing",
+          "line": "The part's own drawing, in place of its size."
+        },
+        "validation": {
+          "name": "Packaging validation",
+          "line": "The packed stack checked before a box is made."
+        }
+      }
+    }
+  },
+  "insideErp": {
+    "above": "Inside the ERP",
+    "heading": "Every desk in the factory.",
+    "line": "Each module will be made for the person who uses it, and will show the three things that person asks every morning.",
+    "desks": {
+      "businessCockpit": {
+        "name": "Business Cockpit",
+        "line": "For owners and business heads. The whole business, as of this minute."
+      },
+      "marketingAndSales": {
+        "name": "Marketing and Sales",
+        "line": "Know the margin before you name the price."
+      },
+      "purchase": {
+        "name": "Purchase",
+        "line": "The right price, with the right approval."
+      },
+      "inventoryAndStores": {
+        "name": "Inventory and Stores",
+        "line": "What came in, what went out, what is left."
+      },
+      "production": {
+        "name": "Production",
+        "line": "Every job, every shift, every reason."
+      },
+      "quality": {
+        "name": "Quality",
+        "line": "Stopped at the gate, not at the customer."
+      },
+      "maintenance": {
+        "name": "Maintenance",
+        "line": "Every machine keeps its history."
+      },
+      "logistics": {
+        "name": "Logistics",
+        "line": "Out of the gate, with its papers."
+      },
+      "financeAndAccounts": {
+        "name": "Finance and Accounts",
+        "line": "Books that match, by themselves."
+      },
+      "invoicing": {
+        "name": "Invoicing",
+        "line": "Your first invoice, free."
+      },
+      "hrms": {
+        "name": "HRMS",
+        "line": "From the gate to the payslip."
+      },
+      "packagingSimulation": {
+        "name": "Packaging Simulation",
+        "line": "From the part to the loaded container."
+      },
+      "certifications": {
+        "name": "Certifications",
+        "line": "Ready for the auditor, any day."
+      },
+      "portals": {
+        "name": "Portals",
+        "line": "One door for customers. One for suppliers."
+      },
+      "legalAndCompliance": {
+        "name": "Legal and Compliance",
+        "line": "Every due date, before it is due."
+      },
+      "organisationAndControl": {
+        "name": "Organisation and control",
+        "line": "Who sees what. Who approves what. Who did what."
+      }
+    },
+    "madeUp": "Made-up figures from a sample company."
+  },
+  "roles": {
+    "above": "Screens by role",
+    "heading": "Each person sees their own work. Nothing more.",
+    "line": "From the CMD to the operator who enters the shift. Roles will be set by plant and by company, and every change will keep its history.",
+    "opens": "Opens",
+    "previous": "Previous screen",
+    "next": "Next screen",
+    "count": "{now} / {all}",
+    "turnedTo": "In front: {name}. Screen: {screen}",
+    "faceScreen": "· {screen}",
+    "roles": {
+      "cmd": {
+        "name": "CMD",
+        "screen": "Home",
+        "opens": "Every module, every plant, every company."
+      },
+      "operationsHead": {
+        "name": "Operations Head",
+        "screen": "Home",
+        "opens": "Business Cockpit, Production, Quality, Maintenance, Purchase, Stores, Sales, Logistics, Finance, HR."
+      },
+      "businessHead": {
+        "name": "Business Head",
+        "screen": "Home",
+        "opens": "Business Cockpit for their own business, with its orders, jobs and receivables."
+      },
+      "salesHead": {
+        "name": "Sales Head",
+        "screen": "Home",
+        "opens": "Sales, Marketing, Logistics and Invoicing."
+      },
+      "marketingHead": {
+        "name": "Marketing Head",
+        "screen": "Home",
+        "opens": "Marketing, and the quotations that came from it."
+      },
+      "purchaseHead": {
+        "name": "Purchase Head",
+        "screen": "Home",
+        "opens": "Purchase, Stores, Inventory, Gate Entry and Payments."
+      },
+      "plantManager": {
+        "name": "Plant Manager",
+        "screen": "Home",
+        "opens": "Production, Quality, Maintenance, Engineering, Stores, Inventory, Logistics, HR."
+      },
+      "storesInCharge": {
+        "name": "Stores In-charge",
+        "screen": "Home",
+        "opens": "Stores, Inventory, Purchase receipts and Gate Entry."
+      },
+      "accountant": {
+        "name": "Accountant",
+        "screen": "Home",
+        "opens": "Invoicing, Accounting, Payments and Payroll."
+      },
+      "financeManager": {
+        "name": "Finance Manager",
+        "screen": "Financial Statistics",
+        "opens": "Accounting, Finance, Payments and Payroll, and every report of the books."
+      },
+      "supervisor": {
+        "name": "Supervisor",
+        "screen": "Production Entry",
+        "opens": "Only the jobs on their own machines, for their own shift."
+      },
+      "storesFloorUser": {
+        "name": "Stores, floor user",
+        "screen": "Goods Receipt",
+        "opens": "Receipts, issues and stock counts of their own store."
+      },
+      "qualityFloorUser": {
+        "name": "Quality, floor user",
+        "screen": "Incoming Inspection",
+        "opens": "Inspection plans and results for the lots given to them."
+      }
+    },
+    "madeUp": "A sample set-up with made-up figures. You decide the roles and what each one opens."
+  },
+  "industries": {
+    "above": "Industries",
+    "heading": "Whatever you make, the questions are the same.",
+    "line": "What did it cost, where is it now, and what did it earn. IxSoul will answer them for any factory that quotes a job, buys material and ships a product.",
+    "lines": {
+      "automotiveParts": "Components made to a drawing and a delivery schedule.",
+      "machining": "Turned, milled and fabricated parts.",
+      "plasticMoulding": "Injection-moulded and blow-moulded parts.",
+      "packaging": "Corrugated boxes, wooden packaging, and reusable PP boxes and bins."
+    }
+  }
+}

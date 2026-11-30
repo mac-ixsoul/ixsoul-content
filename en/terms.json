@@ -1,0 +1,280 @@
+{
+  "description": "The terms on which IxSoul ERP and IxSoul Design are provided.",
+  "heading": "Terms of Service",
+  "sections": [
+    {
+      "heading": "Who we are",
+      "clauses": [
+        {
+          "text": "IxSoul is provided by {company}, with its registered office at {office}, GSTIN {gstin} (\"IxSoul\", \"we\", \"us\")."
+        }
+      ]
+    },
+    {
+      "heading": "These terms",
+      "clauses": [
+        {
+          "text": "These terms govern your use of IxSoul: IxSoul ERP, IxSoul Design (with Packaging Simulation), and the website ixsoul.com."
+        },
+        {
+          "text": "You accept these terms when you create an account, or when you start to use IxSoul."
+        },
+        {
+          "text": "If you accept on behalf of a company, you confirm that you may bind it. \"You\" then means that company."
+        },
+        {
+          "text": "We may change these terms. We will tell account owners by email at least 30 days before a change takes effect. If you do not agree, you may stop using IxSoul before then, and a paid month will be refunded pro rata."
+        }
+      ]
+    },
+    {
+      "heading": "Words used here",
+      "clauses": [
+        {
+          "term": "Account:",
+          "text": "your company's place in IxSoul, with its users."
+        },
+        {
+          "term": "User:",
+          "text": "a person you allow to sign in to your Account."
+        },
+        {
+          "term": "Plan:",
+          "text": "Free, Design, Scale or Enterprise, or any plan we offer later, as shown in the app on the day you choose it."
+        },
+        {
+          "term": "Plant:",
+          "text": "one manufacturing site of yours, at one address."
+        },
+        {
+          "term": "Your Data:",
+          "text": "everything you or your Users put into IxSoul, including designs, masters, orders, documents and people's details."
+        }
+      ]
+    },
+    {
+      "heading": "Your account",
+      "clauses": [
+        {
+          "text": "Give true details when you sign up, and keep them up to date."
+        },
+        {
+          "text": "You decide who your Users are and what each may do. You are responsible for what they do in your Account."
+        },
+        {
+          "text": "Keep sign-in details secret. Tell us at once if you think someone else has used your Account."
+        },
+        {
+          "text": "IxSoul never asks for your password or a one-time code, and never asks you to pay anywhere but inside the app, through our payment provider's page."
+        }
+      ]
+    },
+    {
+      "heading": "Plans, prices and GST",
+      "clauses": [
+        {
+          "text": "The prices are those shown in the app when you choose or change a Plan. Prices exclude GST, which is added at the rate in force."
+        },
+        {
+          "text": "The Design plan is charged per User each month; the Scale and Enterprise plans per Plant each month."
+        },
+        {
+          "text": "Setup is a one-time fee per Plant. It includes the move from Tally that is set out at the time you order."
+        },
+        {
+          "text": "The Free plan is for one login, with the limits shown in the app. We may change those limits, telling account owners by email at least 30 days before."
+        },
+        {
+          "text": "We may change prices for future months. We will tell account owners by email at least 30 days before the change applies to them."
+        }
+      ]
+    },
+    {
+      "heading": "Paying, and invoices",
+      "clauses": [
+        {
+          "text": "Paid Plans are paid monthly, in advance, through our payment provider's own page. IxSoul never sees or keeps your card or bank details."
+        },
+        {
+          "text": "A GST invoice is made for every payment and emailed to {invoiceTo}."
+        },
+        {
+          "title": "Changing Plan in the middle of a month.",
+          "text": "The new Plan starts on the day you change. You are charged for the rest of that month at the new Plan's price, from the day of the change, less what you have already paid for those days on the old Plan. Adding a User or a Plant in the middle of a month is charged the same way, from the day it is added."
+        },
+        {
+          "title": "If a payment is not made.",
+          "points": [
+            "IxSoul Design: the Design plan stops at the end of the paid period, and the Account {afterDesign}. There is no period of grace.",
+            "IxSoul ERP: you have 7 days of grace, during which the ERP works as before. After that your Account becomes {afterGrace} until payment is made.",
+            "In both cases Your Data is kept, as the section \"Ending\" sets out."
+          ]
+        },
+        {
+          "text": "Fees paid are not refundable, except where these terms or the law say otherwise."
+        }
+      ]
+    },
+    {
+      "heading": "Your Data",
+      "clauses": [
+        {
+          "title": "Your Data is yours.",
+          "text": "We use it only to provide IxSoul to you, on your instructions, and as the law requires."
+        },
+        {
+          "text": "We do not sell Your Data, and we do not show it to any other customer. Each company's data is kept apart from every other's."
+        },
+        {
+          "title": "Personal data.",
+          "text": "For the personal data of your staff, customers and suppliers that you put into IxSoul, you are the Data Fiduciary and IxSoul is your Data Processor under the DPDP Act 2023. You make sure you may lawfully give us that data. We process it only on your instructions, and we help you answer the people it concerns."
+        },
+        {
+          "title": "Where it is kept.",
+          "text": "Your Data is kept in India, at {cloud} in Mumbai, and backed up every day. We may use other services in the course of providing IxSoul: email delivery, error reports, the bot check on our website. The list of these services, and what each receives, is published at {servicesList}."
+        },
+        {
+          "title": "If something goes wrong.",
+          "text": "If we learn that Your Data has been reached by someone who should not have it, we will tell you without delay, so that you can tell the people concerned and the Data Protection Board as the law asks of you. We report the matter to CERT-In as the law requires of us."
+        }
+      ]
+    },
+    {
+      "heading": "Using IxSoul fairly",
+      "lead": "You will not:",
+      "clauses": [
+        {
+          "text": "try to reach another company's data, or test IxSoul's security without our written leave (the page \"Report a security problem\" says how to report a weakness);"
+        },
+        {
+          "text": "overload IxSoul, copy it, or take apart its code;"
+        },
+        {
+          "text": "use IxSoul for anything unlawful, or to hold content you have no right to hold;"
+        },
+        {
+          "text": "resell IxSoul without our written agreement."
+        }
+      ]
+    },
+    {
+      "heading": "Designs, figures and decisions",
+      "clauses": [
+        {
+          "text": "IxSoul Design helps your people design packaging. It does not design a box by itself."
+        },
+        {
+          "text": "Strength figures are indicative only. They are worked from the inputs you give and the test standard named beside them. They are not a promise of strength or of safe delivery."
+        },
+        {
+          "text": "You are responsible for checking every design, figure, cost and report before you rely on it, and for the decisions you make with them."
+        }
+      ]
+    },
+    {
+      "heading": "Service and support",
+      "clauses": [
+        {
+          "text": "We work to keep IxSoul available at all times, but we do not promise that it will never be interrupted. We tell account owners in advance of planned maintenance where we can."
+        },
+        {
+          "text": "Help is inside IxSoul, on every screen. A person at IxSoul replies to a written request within 24 hours."
+        }
+      ]
+    },
+    {
+      "heading": "Ending",
+      "clauses": [
+        {
+          "text": "You may close your Account at any time from the app. A paid month is not refunded, except as the section \"These terms\" says."
+        },
+        {
+          "text": "We may suspend or close an Account that breaks these terms. If the matter can be put right, we will give 15 days' written notice to put it right first."
+        },
+        {
+          "title": "Your Data after the end.",
+          "text": "For {exportDays} days after an Account is closed, or after payment stops, you may export Your Data. After that it is deleted from IxSoul, and then from the backups within {backupDays} days. Data the law requires us to keep, such as invoices, is kept for as long as the law requires."
+        }
+      ]
+    },
+    {
+      "heading": "What is ours",
+      "clauses": [
+        {
+          "text": "IxSoul, its software, designs, words and names belong to us or to those who license them to us."
+        },
+        {
+          "text": "You may use IxSoul for your own business while your Account is open. Nothing in these terms gives you any other right in it."
+        },
+        {
+          "text": "If you send us ideas for IxSoul, we may use them without owing you anything."
+        }
+      ]
+    },
+    {
+      "heading": "Limits of our responsibility",
+      "clauses": [
+        {
+          "text": "IxSoul is provided as it is, and as it is available. Beyond what these terms say, we give no promise that it suits a particular purpose."
+        },
+        {
+          "text": "We are not responsible for lost profit, lost business, or loss that could not reasonably be foreseen."
+        },
+        {
+          "text": "Our total responsibility for any claim is limited to what you paid us for IxSoul in the 12 months before the claim arose."
+        },
+        {
+          "text": "Nothing in these terms limits a responsibility that the law does not allow to be limited."
+        }
+      ]
+    },
+    {
+      "heading": "Your promise to us",
+      "clauses": [
+        {
+          "text": "You will cover our costs if a claim is brought against us because of Your Data, or because your Users broke the section \"Using IxSoul fairly\"."
+        }
+      ]
+    }
+  ],
+  "disputes": {
+    "arbitration": {
+      "heading": "Law and disputes",
+      "clauses": [
+        {
+          "text": "These terms are governed by the laws of India."
+        },
+        {
+          "text": "A dispute is first referred to a sole arbitrator under the Arbitration and Conciliation Act 1996. The seat of arbitration is {city}, and the arbitration is held in English. The courts at {city} alone have supervisory power."
+        }
+      ]
+    },
+    "courts": {
+      "heading": "Law and disputes",
+      "clauses": [
+        {
+          "text": "These terms are governed by the laws of India."
+        },
+        {
+          "text": "The courts at {city} alone may hear any dispute."
+        }
+      ]
+    }
+  },
+  "closing": {
+    "heading": "Grievance officer and contact",
+    "clauses": [
+      {
+        "text": "Grievance officer: {grievanceOfficer}, at {grievanceMailbox}. We acknowledge a grievance within 24 hours and resolve it within 15 days."
+      },
+      {
+        "text": "For anything else, use the contact form on ixsoul.com."
+      },
+      {
+        "text": "We send notices to the account owner's email address."
+      }
+    ]
+  },
+  "blank": "(to be filled)",
+  "lastChanged": "Last changed: {date}. Version {version}."
+}

@@ -1,0 +1,214 @@
+{
+  "listTitle": "{count} desks · choose yours",
+  "learnMore": "Learn more",
+  "built": "Built",
+  "packagingNote": "A screen design, not working software yet. Pallet and container are coming.",
+  "facts": {
+    "marketingAndSales": [
+      {
+        "label": "Quotation Q-0418 · 25,000 cartons",
+        "value": "Margin 18.0%"
+      },
+      {
+        "label": "Quotations below the margin floor",
+        "value": "2 of 11"
+      },
+      {
+        "label": "Sample Auto Parts · credit limit",
+        "value": "₹6.4 lakh over"
+      }
+    ],
+    "purchase": [
+      {
+        "label": "PO-1176 · material, 12 MT",
+        "value": "₹4.82 lakh"
+      },
+      {
+        "label": "Rate contract · 3 suppliers compared",
+        "value": "Best ₹38.50 a kg"
+      },
+      {
+        "label": "Order, receipt and bill",
+        "value": "Matched"
+      }
+    ],
+    "inventoryAndStores": [
+      {
+        "label": "Material reels · scanned in and out",
+        "value": "312 reels · 184 MT"
+      },
+      {
+        "label": "Issued to job J-24152, by scan",
+        "value": "22 reels · 9.6 MT"
+      },
+      {
+        "label": "Stock older than 90 days",
+        "value": "₹2.1 lakh"
+      }
+    ],
+    "production": [
+      {
+        "label": "J-24152 · Printer-Slotter PS-03 · Shift B",
+        "value": "5,600 of 6,000 cartons"
+      },
+      {
+        "label": "Material Usage on this job",
+        "value": "5.2% against 4.0%"
+      },
+      {
+        "label": "Live margin of this job",
+        "value": "11.0% against 18.0%"
+      }
+    ],
+    "quality": [
+      {
+        "label": "Incoming · material lot L-218",
+        "value": "2 of 12 reels under GSM"
+      },
+      {
+        "label": "Tests · GSM, BF, moisture, Cobb",
+        "value": "Against their limits"
+      },
+      {
+        "label": "Complaint C-031 · print smudge",
+        "value": "Corrective action done"
+      }
+    ],
+    "maintenance": [
+      {
+        "label": "Printer-Slotter PS-03 · preventive check",
+        "value": "Due in 2 days"
+      },
+      {
+        "label": "Breakdowns this month",
+        "value": "2 · 5 hours lost"
+      },
+      {
+        "label": "Cost per running hour",
+        "value": "By machine"
+      }
+    ],
+    "logistics": [
+      {
+        "label": "Dispatch today",
+        "value": "3 loads · 2 loaded"
+      },
+      {
+        "label": "e-way bill with every load",
+        "value": "Generated"
+      },
+      {
+        "label": "Proof of delivery awaited",
+        "value": "4 of 31"
+      }
+    ],
+    "financeAndAccounts": [
+      {
+        "label": "Bank reconciliation",
+        "value": "3 accounts"
+      },
+      {
+        "label": "Receivables over 60 days",
+        "value": "₹38.6 lakh · 14 parties"
+      },
+      {
+        "label": "GST for October",
+        "value": "Books against GSTR-2B"
+      }
+    ],
+    "invoicing": [
+      {
+        "label": "Tax invoice INV-2291",
+        "value": "₹11.5 lakh · IRN"
+      },
+      {
+        "label": "Unpaid invoices",
+        "value": "₹22.5 lakh · 9 invoices"
+      },
+      {
+        "label": "Credit note CN-0087",
+        "value": "₹16,100"
+      }
+    ],
+    "hrms": [
+      {
+        "label": "Employee record · work card, HR and pay parts",
+        "value": "By home plant"
+      },
+      {
+        "label": "Warnings, ID card, Employee Directory",
+        "value": "With approvals"
+      },
+      {
+        "label": "Attendance and pay run",
+        "value": "Present today · pay run"
+      }
+    ],
+    "packagingSimulation": [
+      {
+        "label": "Boxes to a pallet",
+        "value": "Pallet pattern"
+      },
+      {
+        "label": "Pallets to a container",
+        "value": "Container loading"
+      }
+    ],
+    "certifications": [
+      {
+        "label": "ISO 9001 · FSC · BRCGS",
+        "value": "With scope and expiry"
+      },
+      {
+        "label": "Expiry dates",
+        "value": "Go to the Legal calendar"
+      },
+      {
+        "label": "Records for the audit",
+        "value": "Found in one search"
+      }
+    ],
+    "portals": [
+      {
+        "label": "Customer · order SO-2291",
+        "value": "In production · 74%"
+      },
+      {
+        "label": "Customer · artwork approval",
+        "value": "CB-2210 rev B"
+      },
+      {
+        "label": "Supplier · payment for PO-1169",
+        "value": "Paid"
+      }
+    ],
+    "legalAndCompliance": [
+      {
+        "label": "Compliance calendar",
+        "value": "3 due this month"
+      },
+      {
+        "label": "Factory licence",
+        "value": "Valid to December"
+      },
+      {
+        "label": "Contracts",
+        "value": "12 · 2 up for renewal"
+      }
+    ],
+    "organisationAndControl": [
+      {
+        "label": "Roles, by plant and by company",
+        "value": "Built-in and your own · changed by request"
+      },
+      {
+        "label": "Change history",
+        "value": "Every change, with a name"
+      },
+      {
+        "label": "Requests and approvals",
+        "value": "Plants, companies, access, roles"
+      }
+    ]
+  }
+}

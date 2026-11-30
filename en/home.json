@@ -1,0 +1,159 @@
+{
+  "madeUp": "An example with made-up figures.",
+  "firstScreen": {
+    "above": "IxSoul · for manufacturers",
+    "headline": [
+      "From the first drawing",
+      "to the last rupee."
+    ],
+    "line": "One system for the whole factory: design, purchase, production, dispatch, accounts and people. It will show what every job earns, while the job is still running.",
+    "followOneJob": "Follow one job",
+    "hint": "Scroll to follow the job ↓",
+    "lineDescription": "Job J-24152, 25,000 cartons CB-2210, drawn as a single line: the drawing, the quotation, the factory, the box, the truck and the payment.",
+    "tripDescription": "Job J-24152 from the drawing to the payment: drawn, quoted, made, packed, shipped and paid.",
+    "stillToCome": "Still to come",
+    "stops": {
+      "drawn": {
+        "name": "Drawn",
+        "fact": [
+          "RSC · 5-ply BC",
+          "773 × 359 × 98 mm"
+        ]
+      },
+      "quoted": {
+        "name": "Quoted",
+        "fact": [
+          "Quotation Q-0418",
+          "margin 18.0%"
+        ]
+      },
+      "made": {
+        "name": "Made",
+        "fact": [
+          "74% made",
+          "margin as it runs 11.0%"
+        ]
+      },
+      "packed": {
+        "name": "Packed"
+      },
+      "shipped": {
+        "name": "Shipped"
+      },
+      "paid": {
+        "name": "Paid"
+      }
+    }
+  },
+  "margin": {
+    "heading": "Where the margin goes.",
+    "line": "IxSoul will compare every job as it was quoted with the job as it ran, and name each gap: how much, where it was found, and who owns it."
+  },
+  "calculator": {
+    "above": "Your own figures",
+    "heading": "What is one point of margin worth in your factory?",
+    "line": "Move the two sliders. Nothing you enter leaves this page.",
+    "causes": {
+      "materialPrice": "Material Price",
+      "materialUsage": "Material Usage",
+      "manHours": "Man-Hours",
+      "plantRunningCost": "Plant Running Cost",
+      "rejection": "Rejection",
+      "freight": "Freight",
+      "priceRealised": "Price Realised",
+      "volume": "Volume"
+    },
+    "fields": {
+      "sales": {
+        "label": "Sales in a month",
+        "hint": "Invoiced value of one month, before GST."
+      },
+      "marginQuoted": {
+        "label": "Margin you quote",
+        "hint": "The margin you put in your quotations."
+      },
+      "materialBought": {
+        "label": "Material bought in a month",
+        "hint": "Raw material, packing, consumables and outside job work."
+      },
+      "paidAboveQuote": {
+        "label": "Paid above the quote",
+        "hint": "How much more you paid than the rate in the quote."
+      },
+      "lossAllowed": {
+        "label": "Loss the quote allowed",
+        "hint": "Waste and trim the quote allowed for."
+      },
+      "lossRan": {
+        "label": "Loss that ran",
+        "hint": "Waste, trim, start-up loss and costlier grades actually used."
+      },
+      "wages": {
+        "label": "Wages in a month",
+        "hint": "Wages of the people who make the product."
+      },
+      "hoursAboveQuote": {
+        "label": "Hours above the quote",
+        "hint": "Extra hours worked, overtime and paid idle time included."
+      },
+      "plantHoursAboveQuote": {
+        "label": "Plant hours above the quote",
+        "hint": "Machine hours beyond what the quote allowed: breakdowns, setups, slow running."
+      },
+      "costOfPlantHour": {
+        "label": "Cost of one plant hour",
+        "hint": "Power, fuel, consumables and upkeep. No wages."
+      },
+      "rejectionCost": {
+        "label": "Rework, rejects, returns and quality debit notes",
+        "hint": "The full cost of pieces rejected or reworked in the month."
+      },
+      "freightAboveQuote": {
+        "label": "Freight above the quote",
+        "hint": "Freight paid beyond what the quote allowed."
+      },
+      "priceGivenAway": {
+        "label": "Discounts, price cuts and late-payment cost beyond the quote",
+        "hint": "Money received below the quote, including debit notes for price or delay."
+      },
+      "fixedCosts": {
+        "label": "Fixed costs in a month",
+        "hint": "Rent, depreciation, staff salaries and interest."
+      },
+      "outputAgainstPlan": {
+        "label": "Output against plan",
+        "hint": "100 means you made what you planned. Left empty, it is taken as 100."
+      }
+    },
+    "units": {
+      "lakh": "₹ lakh",
+      "percent": "%",
+      "hours": "hours",
+      "rupees": "₹"
+    },
+    "addMore": "Add more causes",
+    "marginEarned": "Margin earned",
+    "pointsLost": "Points lost",
+    "pointsWonBack": "points won back",
+    "lostAMonth": "Lost a month",
+    "lostAYear": "Lost a year",
+    "estimate": "An estimate from your figures, not a promise.",
+    "emptyTakenAs": "Left empty: output taken as 100% of plan.",
+    "needSales": "Enter your sales in a month to see the result.",
+    "notAFigure": "Enter a plain figure, such as 12.5.",
+    "outOfRange": "This figure is outside what the calculator takes.",
+    "quick": {
+      "lostLabel": "Margin lost between quote and payment",
+      "points": "{points} points",
+      "pointsDerived": "{points} points, from your figures",
+      "pointsWonBackDerived": "{points} points won back, from your figures",
+      "openOwn": "Enter my own figures",
+      "closeOwn": "Back to the simple sliders",
+      "ownLine": "Rough monthly figures are enough. The points are worked out from what you enter.",
+      "boxesLine": "Enter rough monthly figures. Nothing you enter leaves this page.",
+      "thatIs": "That is",
+      "aYear": "every month, or {year} a year.",
+      "note": "An estimate from the figures above, not a promise. IxSoul will show you where each point goes, on the day it goes, so that you can decide which to win back."
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "trust": {
+    "above": "Trust",
+    "heading": "Nothing moves without a name on it.",
+    "points": [
+      "Your data will be walled off. No company will ever see another's.",
+      "Every request will wait for the right approver. Every change will keep its history.",
+      "Costs will come from your own plant, never from someone else's averages.",
+      "Stock, bank, GST and party ledgers will reconcile by themselves.",
+      "Built by a manufacturer who needed it.",
+      "What is planned is marked Coming. Nothing here is dressed up."
+    ],
+    "stripName": "Who builds IxSoul",
+    "strip": [
+      "Built by IxSoul Technologies."
+    ]
+  },
+  "start": {
+    "above": "How you start",
+    "heading": "Three steps. One plant at a time.",
+    "steps": [
+      {
+        "name": "Register interest",
+        "line": "Tell us about your plant. When sign-up opens, you will start free: one login, no card, invoices and designs with your own data."
+      },
+      {
+        "name": "Set up one plant",
+        "line": "Your machines, materials, customers and suppliers will be loaded from Excel. The move from Tally will be part of the setup."
+      },
+      {
+        "name": "Run one order",
+        "line": "Follow it from quote to payment. Then add your people by role, and the next plant when you are ready."
+      }
+    ]
+  },
+  "pricing": {
+    "above": "Pricing",
+    "heading": "Start free. Pay by the plant.",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "line": "Invoicing and Design, to see how IxSoul works."
+      },
+      "design": {
+        "name": "Design",
+        "line": "Designing Software and Packaging Simulation, for a designer or a design desk."
+      },
+      "scale": {
+        "name": "Scale",
+        "line": "The ERP for the plant. HRMS can be added."
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "line": "The ERP with HRMS included, up to 100 employees."
+      }
+    },
+    "per": {
+      "login": "one login",
+      "user": "per user, a month",
+      "plant": "per plant, a month"
+    },
+    "priceNote": "{per} · {gst}",
+    "setup": "Setup {setup} per plant, with the move from Tally included. {gst}.",
+    "from": "Launch prices, {month} {year}."
+  },
+  "questions": {
+    "above": "Questions",
+    "heading": "Asked before every start.",
+    "asked": [
+      {
+        "question": "Is IxSoul only for packaging makers?",
+        "answer": "No. It is for any factory that quotes a job, buys material, makes a product and ships it. Packaging plants will use it first; automotive parts, machining and plastic moulding follow the same record."
+      },
+      {
+        "question": "Do I have to take everything at once?",
+        "answer": "No. You will start free with Invoicing and Design. Take the ERP for one plant when you are ready, and add HRMS or another plant later."
+      },
+      {
+        "question": "We use Tally and Excel today. What happens to that?",
+        "answer": "Your masters will be loaded from Excel, and the move from Tally will be included in the setup."
+      },
+      {
+        "question": "Will my people use it on the shop floor?",
+        "answer": "Each person will see only their own work. Shift entry will be made from a phone, and material issued by scan."
+      },
+      {
+        "question": "Where is my data kept, and who can see it?",
+        "answer": "No company will ever see another company's data, and every change will keep a name and a time."
+      },
+      {
+        "question": "What does it cost?",
+        "answer": "It will be free for one login. The ERP will be priced by the plant, by the month, with a one-time setup."
+      }
+    ],
+    "seePlans": "See the plans"
+  },
+  "begin": {
+    "above": "Begin",
+    "heading": [
+      "From your first drawing",
+      "to your last rupee."
+    ],
+    "line": "Start with one job. Invoicing and design will be free, with one login and no card."
+  }
+}

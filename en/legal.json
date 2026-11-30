@@ -1,0 +1,51 @@
+{
+  "accessibility": {
+    "description": "What the IxSoul website does to be usable by everyone, and how to tell us when it is not.",
+    "heading": "Accessibility",
+    "parts": [
+      {
+        "heading": "What we aim for",
+        "words": "The IxSoul website aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2, level AA."
+      },
+      {
+        "heading": "What we do",
+        "words": "Every page works by keyboard alone, with a visible place for the keyboard and a link to skip the menus. Text and controls meet the contrast WCAG asks for. Every picture of a screen carries words that say what it shows. If your device asks for less movement, the pages stay still. With scripts switched off the pages still read whole, except the calculator's answer and the two forms, which need them."
+      },
+      {
+        "heading": "How we check",
+        "words": "Automatic tests run on every change. Before launch, the pages will also be tried by hand with a screen reader on a computer and on a phone, and in Safari, Chrome and Firefox."
+      }
+    ],
+    "gapsHeading": "What does not work yet",
+    "film": "The film has no sound, so it needs no captions; our rules ask for it to be described in words beside it, which the hand checks will confirm.",
+    "tell": {
+      "heading": "Tell us",
+      "words": "If something on this website does not work for you, tell us through the contact form, and a person at IxSoul will reply within 24 hours."
+    },
+    "contact": "Contact us ›",
+    "lastChecked": "Last checked: {date}."
+  },
+  "security": {
+    "description": "How to tell IxSoul about a weakness in its website or in IxSoul itself, safely.",
+    "heading": "Report a security problem",
+    "line": "If you have found a weakness in the IxSoul website or in IxSoul itself, please tell us. We read every report.",
+    "parts": [
+      {
+        "heading": "How to report",
+        "words": "Write to {mailbox}. Say what you found, where, and how to see it again. Please do not put anyone's personal data in the report."
+      },
+      {
+        "heading": "What we ask",
+        "words": "Look only as far as you need to show the problem. Do not read, change or delete data that is not yours, do not slow the service down, and do not try to trick our people. Give us time to fix the problem before you tell anyone else."
+      },
+      {
+        "heading": "What we promise",
+        "words": "We will reply within 3 working days, keep you informed until it is fixed, and thank you by name if you wish. We will not take action against a person who reports in good faith and keeps to what we ask."
+      },
+      {
+        "heading": "Rewards",
+        "words": "We do not pay rewards for reports at present."
+      }
+    ]
+  }
+}

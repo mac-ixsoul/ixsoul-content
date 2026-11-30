@@ -1,0 +1,130 @@
+{
+  "contact": {
+    "description": "Tell us what you make. A person at IxSoul reads every message and replies within 24 hours.",
+    "above": "Contact us",
+    "heading": "Tell us what you make.",
+    "line": "A person at IxSoul reads every message and replies within 24 hours.",
+    "points": [
+      {
+        "name": "See it on your own job.",
+        "line": "We will set up one of your parts and one of your orders, and walk you through it."
+      },
+      {
+        "name": "An easy and swift move from your current tool.",
+        "line": "Tell us what your organisation uses today. The move will be part of the setup."
+      },
+      {
+        "name": "Already a customer?",
+        "line": "Help is inside IxSoul, on every screen."
+      }
+    ],
+    "signIn": "Sign in ›",
+    "safety": "IxSoul will never ask for a password, a one-time code or a payment by message or by phone. IxSoul uses only ixsoul.com."
+  },
+  "fields": {
+    "name": "Your name",
+    "company": "Company",
+    "phone": "Phone",
+    "email": "Work email",
+    "city": "City",
+    "industry": "What you make",
+    "interest": "What you want to see",
+    "plants": "Plants",
+    "message": "Message",
+    "ask": "What you ask",
+    "details": "Details"
+  },
+  "optional": "(optional)",
+  "chooseOne": "Choose one",
+  "choices": {
+    "industry": {
+      "automotive": "Automotive Parts",
+      "machining": "Machining",
+      "moulding": "Plastic Moulding",
+      "packaging": "Packaging",
+      "other": "Something else"
+    },
+    "interest": {
+      "erp": "IxSoul ERP",
+      "design": "Designing Software",
+      "simulation": "Packaging Simulation",
+      "invoicing": "Invoicing",
+      "hrms": "HRMS",
+      "certifications": "Certifications",
+      "unsure": "Not sure yet"
+    },
+    "plants": {
+      "one": "1",
+      "few": "2 to 5",
+      "many": "More than 5"
+    },
+    "ask": {
+      "see": "See what you hold",
+      "correct": "Correct it",
+      "delete": "Delete it"
+    }
+  },
+  "consent": {
+    "line": "IxSoul may use these details to reply to me. They are not used for anything else, and not shared.",
+    "privacy": "Privacy ›"
+  },
+  "send": {
+    "enquiry": "Send message",
+    "privacy": "Send request"
+  },
+  "wrong": {
+    "empty": "Please fill this in.",
+    "email": "Please enter an email address, such as name@company.com.",
+    "phone": "Please use digits only, with + or - if needed.",
+    "choose": "Please choose one.",
+    "tick": "Please tick the box above so that we may reply to you.",
+    "notSent": "Your message could not be sent. Please try again in a minute."
+  },
+  "sent": {
+    "above": "Sent",
+    "heading": "Thank you. We have your message.",
+    "line": "You will hear from a person at IxSoul within 24 hours.",
+    "back": "Back to Home"
+  },
+  "closed": "The form is closed for a short while. Please write to {mailbox}, and a person at IxSoul will reply within 24 hours.",
+  "noScript": "This form needs scripts switched on in your browser.",
+  "privacy": {
+    "description": "What the IxSoul website collects, why, who reads it, and how long it is kept.",
+    "heading": "Privacy",
+    "parts": [
+      {
+        "heading": "Who we are",
+        "words": "IxSoul Technologies, India, runs ixsoul.com."
+      },
+      {
+        "heading": "What we collect",
+        "words": "Only what you type into our forms: your name, company, city, phone, work email, what you make, what you want to see, the number of plants, and your message. The website sets no cookies, keeps nothing in your browser, and does not track you."
+      },
+      {
+        "heading": "Why",
+        "words": "To reply to you, and for nothing else. We do not sell or share your details, and we do not add you to a mailing list."
+      },
+      {
+        "heading": "Who reads it",
+        "words": "People at IxSoul who answer enquiries."
+      },
+      {
+        "heading": "Where it goes",
+        "words": "Your message is sent as an email to IxSoul's mailbox. On the way it passes through Vercel, which runs the website; Cloudflare, which runs the bot check; and Resend, which sends the email and keeps a copy for 30 days. If sending fails, Sentry records the failure, without your words, your address or your IP."
+      },
+      {
+        "heading": "How long",
+        "words": "Enquiries are kept in IxSoul's mailbox for 12 months, then deleted."
+      },
+      {
+        "heading": "Your rights",
+        "words": "Under India's Digital Personal Data Protection Act 2023, you may ask to see, correct or delete what you sent us. Use the form below; we will answer within 30 days."
+      }
+    ],
+    "changes": {
+      "heading": "Changes",
+      "words": "If this notice changes, the date at its foot changes with it."
+    },
+    "lastChanged": "Last changed: {date}."
+  }
+}
