@@ -1,0 +1,31 @@
+{
+  "terms": {
+    "details": {
+      "company": null,
+      "office": null,
+      "gstin": null,
+      "cloud": null,
+      "servicesList": null,
+      "afterGrace": null,
+      "afterDesign": null,
+      "invoiceTo": null,
+      "exportDays": null,
+      "backupDays": null,
+      "city": null,
+      "grievanceOfficer": null,
+      "grievanceMailbox": null
+    },
+    "disputes": {
+      "form": "arbitration",
+      "ruled": false
+    },
+    "version": null,
+    "changed": null
+  },
+  "privacy": {
+    "changed": {
+      "year": 2027,
+      "month": 1
+    }
+  }
+}
