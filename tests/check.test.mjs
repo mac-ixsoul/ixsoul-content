@@ -1,4 +1,4 @@
-// The tests of this repository's own check, scripts/check.mjs (BO-3a). They
+// The tests of this repository's own check, scripts/check.mjs (BO-3a; the shapes, BO-3b). They
 // were the website's until BO-3a; they live here now, because the website reads
 // this repository as data and never runs its code.
 //
@@ -92,4 +92,15 @@ test('the settings may hold null, a whole number, true or false; no fraction, an
   ]);
   const listed = copyOfRepository((at) => write(at, 'settings.json', '[]\n'));
   assert.deepEqual(repositoryFaults(listed), ['settings.json: should be a set of named fields']);
+});
+
+test('the shapes may hold whole numbers besides texts; no blank, no true or false, and their texts are checked', () => {
+  const folder = copyOfRepository((at) => {
+    const site = { kind: 'text', most: 80, least: null, open: true, label: 'a&b' };
+    write(at, 'shapes.json', JSON.stringify({ site }));
+  });
+  const why = 'should be text, a whole number, a list or a set of named fields';
+  assert.deepEqual(repositoryFaults(folder), [
+    `shapes.json.site.least: ${why}`, `shapes.json.site.open: ${why}`, 'shapes.json.site.label: holds "&"; write "and"',
+  ]);
 });

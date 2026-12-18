@@ -1,0 +1,1899 @@
+{
+  "desks": {
+    "kind": "object",
+    "fields": {
+      "listTitle": {
+        "kind": "text",
+        "most": 80
+      },
+      "learnMore": {
+        "kind": "text",
+        "most": 80
+      },
+      "built": {
+        "kind": "text",
+        "most": 80
+      },
+      "packagingNote": {
+        "kind": "text",
+        "most": 300
+      },
+      "facts": {
+        "kind": "record",
+        "keys": [
+          "marketingAndSales",
+          "purchase",
+          "inventoryAndStores",
+          "production",
+          "quality",
+          "maintenance",
+          "logistics",
+          "financeAndAccounts",
+          "invoicing",
+          "hrms",
+          "packagingSimulation",
+          "certifications",
+          "portals",
+          "legalAndCompliance",
+          "organisationAndControl"
+        ],
+        "of": {
+          "kind": "list",
+          "of": {
+            "kind": "object",
+            "fields": {
+              "label": {
+                "kind": "text",
+                "most": 80
+              },
+              "value": {
+                "kind": "text",
+                "most": 80
+              }
+            }
+          },
+          "least": 1,
+          "most": 3
+        }
+      }
+    }
+  },
+  "form": {
+    "kind": "object",
+    "fields": {
+      "contact": {
+        "kind": "object",
+        "fields": {
+          "description": {
+            "kind": "text",
+            "most": 300
+          },
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "points": {
+            "kind": "list",
+            "of": {
+              "kind": "object",
+              "fields": {
+                "name": {
+                  "kind": "text",
+                  "most": 300
+                },
+                "line": {
+                  "kind": "text",
+                  "most": 300
+                }
+              }
+            },
+            "least": 1,
+            "most": 6
+          },
+          "signIn": {
+            "kind": "text",
+            "most": 80
+          },
+          "safety": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      },
+      "fields": {
+        "kind": "map",
+        "of": {
+          "kind": "text",
+          "most": 80
+        }
+      },
+      "optional": {
+        "kind": "text",
+        "most": 80
+      },
+      "chooseOne": {
+        "kind": "text",
+        "most": 80
+      },
+      "choices": {
+        "kind": "map",
+        "of": {
+          "kind": "map",
+          "of": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "consent": {
+        "kind": "object",
+        "fields": {
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "privacy": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "send": {
+        "kind": "object",
+        "fields": {
+          "enquiry": {
+            "kind": "text",
+            "most": 80
+          },
+          "privacy": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "wrong": {
+        "kind": "object",
+        "fields": {
+          "empty": {
+            "kind": "text",
+            "most": 300
+          },
+          "email": {
+            "kind": "text",
+            "most": 300
+          },
+          "phone": {
+            "kind": "text",
+            "most": 300
+          },
+          "choose": {
+            "kind": "text",
+            "most": 300
+          },
+          "tick": {
+            "kind": "text",
+            "most": 300
+          },
+          "notSent": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      },
+      "sent": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "back": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "closed": {
+        "kind": "text",
+        "most": 300
+      },
+      "noScript": {
+        "kind": "text",
+        "most": 300
+      },
+      "privacy": {
+        "kind": "object",
+        "fields": {
+          "description": {
+            "kind": "text",
+            "most": 300
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "parts": {
+            "kind": "list",
+            "of": {
+              "kind": "object",
+              "fields": {
+                "heading": {
+                  "kind": "text",
+                  "most": 300
+                },
+                "words": {
+                  "kind": "text",
+                  "most": 1200
+                }
+              }
+            },
+            "least": 1,
+            "most": 20
+          },
+          "changes": {
+            "kind": "object",
+            "fields": {
+              "heading": {
+                "kind": "text",
+                "most": 300
+              },
+              "words": {
+                "kind": "text",
+                "most": 1200
+              }
+            }
+          },
+          "lastChanged": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      }
+    }
+  },
+  "home": {
+    "kind": "object",
+    "fields": {
+      "madeUp": {
+        "kind": "text",
+        "most": 300
+      },
+      "firstScreen": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "headline": {
+            "kind": "pair",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "followOneJob": {
+            "kind": "text",
+            "most": 80
+          },
+          "hint": {
+            "kind": "text",
+            "most": 300
+          },
+          "lineDescription": {
+            "kind": "text",
+            "most": 300
+          },
+          "tripDescription": {
+            "kind": "text",
+            "most": 300
+          },
+          "stillToCome": {
+            "kind": "text",
+            "most": 80
+          },
+          "stops": {
+            "kind": "record",
+            "keys": [
+              "drawn",
+              "quoted",
+              "made",
+              "packed",
+              "shipped",
+              "paid"
+            ],
+            "of": {
+              "kind": "object",
+              "fields": {
+                "name": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "fact": {
+                  "kind": "optional",
+                  "of": {
+                    "kind": "pair",
+                    "most": 80
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "margin": {
+        "kind": "object",
+        "fields": {
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      },
+      "calculator": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "causes": {
+            "kind": "record",
+            "keys": [
+              "materialPrice",
+              "materialUsage",
+              "manHours",
+              "plantRunningCost",
+              "rejection",
+              "freight",
+              "priceRealised",
+              "volume"
+            ],
+            "of": {
+              "kind": "text",
+              "most": 80
+            }
+          },
+          "fields": {
+            "kind": "record",
+            "keys": [
+              "sales",
+              "marginQuoted",
+              "materialBought",
+              "paidAboveQuote",
+              "lossAllowed",
+              "lossRan",
+              "wages",
+              "hoursAboveQuote",
+              "plantHoursAboveQuote",
+              "costOfPlantHour",
+              "rejectionCost",
+              "freightAboveQuote",
+              "priceGivenAway",
+              "fixedCosts",
+              "outputAgainstPlan"
+            ],
+            "of": {
+              "kind": "object",
+              "fields": {
+                "label": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "hint": {
+                  "kind": "text",
+                  "most": 300
+                }
+              }
+            }
+          },
+          "units": {
+            "kind": "record",
+            "keys": [
+              "lakh",
+              "percent",
+              "hours",
+              "rupees"
+            ],
+            "of": {
+              "kind": "text",
+              "most": 80
+            }
+          },
+          "addMore": {
+            "kind": "text",
+            "most": 80
+          },
+          "marginEarned": {
+            "kind": "text",
+            "most": 80
+          },
+          "pointsLost": {
+            "kind": "text",
+            "most": 80
+          },
+          "pointsWonBack": {
+            "kind": "text",
+            "most": 80
+          },
+          "lostAMonth": {
+            "kind": "text",
+            "most": 80
+          },
+          "lostAYear": {
+            "kind": "text",
+            "most": 80
+          },
+          "estimate": {
+            "kind": "text",
+            "most": 300
+          },
+          "emptyTakenAs": {
+            "kind": "text",
+            "most": 300
+          },
+          "needSales": {
+            "kind": "text",
+            "most": 300
+          },
+          "notAFigure": {
+            "kind": "text",
+            "most": 300
+          },
+          "outOfRange": {
+            "kind": "text",
+            "most": 300
+          },
+          "quick": {
+            "kind": "object",
+            "fields": {
+              "lostLabel": {
+                "kind": "text",
+                "most": 80
+              },
+              "points": {
+                "kind": "text",
+                "most": 80
+              },
+              "pointsDerived": {
+                "kind": "text",
+                "most": 300
+              },
+              "pointsWonBackDerived": {
+                "kind": "text",
+                "most": 300
+              },
+              "openOwn": {
+                "kind": "text",
+                "most": 80
+              },
+              "closeOwn": {
+                "kind": "text",
+                "most": 80
+              },
+              "ownLine": {
+                "kind": "text",
+                "most": 300
+              },
+              "boxesLine": {
+                "kind": "text",
+                "most": 300
+              },
+              "thatIs": {
+                "kind": "text",
+                "most": 80
+              },
+              "aYear": {
+                "kind": "text",
+                "most": 80
+              },
+              "note": {
+                "kind": "text",
+                "most": 300
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "home2": {
+    "kind": "object",
+    "fields": {
+      "oneJob": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "job": {
+            "kind": "text",
+            "most": 80
+          },
+          "cardNumber": {
+            "kind": "text",
+            "most": 80
+          },
+          "cardLeaves": {
+            "kind": "text",
+            "most": 80
+          },
+          "steps": {
+            "kind": "record",
+            "keys": [
+              "design",
+              "quote",
+              "order",
+              "purchase",
+              "store",
+              "production",
+              "dispatch",
+              "invoice",
+              "deliveryReceipt",
+              "payment"
+            ],
+            "of": {
+              "kind": "object",
+              "fields": {
+                "name": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "who": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "what": {
+                  "kind": "text",
+                  "most": 300
+                },
+                "leaves": {
+                  "kind": "text",
+                  "most": 80
+                }
+              }
+            }
+          }
+        }
+      },
+      "products": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "erp": {
+            "kind": "object",
+            "fields": {
+              "title": {
+                "kind": "text",
+                "most": 80
+              },
+              "heading": {
+                "kind": "text",
+                "most": 300
+              },
+              "line": {
+                "kind": "text",
+                "most": 300
+              },
+              "seeEveryModule": {
+                "kind": "text",
+                "most": 80
+              },
+              "desks": {
+                "kind": "record",
+                "keys": [
+                  "design",
+                  "sales",
+                  "purchase",
+                  "stores",
+                  "production",
+                  "quality",
+                  "dispatch",
+                  "accounts"
+                ],
+                "of": {
+                  "kind": "object",
+                  "fields": {
+                    "name": {
+                      "kind": "text",
+                      "most": 80
+                    },
+                    "leaves": {
+                      "kind": "text",
+                      "most": 80
+                    }
+                  }
+                }
+              },
+              "deskLeaves": {
+                "kind": "text",
+                "most": 80
+              },
+              "band": {
+                "kind": "pair",
+                "most": 300
+              }
+            }
+          },
+          "design": {
+            "kind": "object",
+            "fields": {
+              "title": {
+                "kind": "text",
+                "most": 80
+              },
+              "heading": {
+                "kind": "text",
+                "most": 300
+              },
+              "line": {
+                "kind": "text",
+                "most": 300
+              },
+              "learnMore": {
+                "kind": "text",
+                "most": 80
+              },
+              "steps": {
+                "kind": "record",
+                "keys": [
+                  "yourPart",
+                  "insertsRoundIt",
+                  "theBox",
+                  "packPattern",
+                  "pallet",
+                  "container",
+                  "readyToMake"
+                ],
+                "of": {
+                  "kind": "text",
+                  "most": 80
+                }
+              },
+              "firstStepNote": {
+                "kind": "text",
+                "most": 300
+              },
+              "filmDescription": {
+                "kind": "text",
+                "most": 300
+              },
+              "filmNote": {
+                "kind": "text",
+                "most": 300
+              },
+              "partCaption": {
+                "kind": "text",
+                "most": 80
+              },
+              "partInPackingCaption": {
+                "kind": "text",
+                "most": 80
+              },
+              "outputs": {
+                "kind": "record",
+                "keys": [
+                  "drawingSheet",
+                  "weights",
+                  "readsDrawing",
+                  "validation"
+                ],
+                "of": {
+                  "kind": "object",
+                  "fields": {
+                    "name": {
+                      "kind": "text",
+                      "most": 80
+                    },
+                    "line": {
+                      "kind": "text",
+                      "most": 300
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "insideErp": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "desks": {
+            "kind": "record",
+            "keys": [
+              "businessCockpit",
+              "marketingAndSales",
+              "purchase",
+              "inventoryAndStores",
+              "production",
+              "quality",
+              "maintenance",
+              "logistics",
+              "financeAndAccounts",
+              "invoicing",
+              "hrms",
+              "packagingSimulation",
+              "certifications",
+              "portals",
+              "legalAndCompliance",
+              "organisationAndControl"
+            ],
+            "of": {
+              "kind": "object",
+              "fields": {
+                "name": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "line": {
+                  "kind": "text",
+                  "most": 300
+                }
+              }
+            }
+          },
+          "madeUp": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      },
+      "roles": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "opens": {
+            "kind": "text",
+            "most": 80
+          },
+          "previous": {
+            "kind": "text",
+            "most": 80
+          },
+          "next": {
+            "kind": "text",
+            "most": 80
+          },
+          "count": {
+            "kind": "text",
+            "most": 80
+          },
+          "turnedTo": {
+            "kind": "text",
+            "most": 300
+          },
+          "faceScreen": {
+            "kind": "text",
+            "most": 80
+          },
+          "roles": {
+            "kind": "record",
+            "keys": [
+              "cmd",
+              "operationsHead",
+              "businessHead",
+              "salesHead",
+              "marketingHead",
+              "purchaseHead",
+              "plantManager",
+              "storesInCharge",
+              "accountant",
+              "financeManager",
+              "supervisor",
+              "storesFloorUser",
+              "qualityFloorUser"
+            ],
+            "of": {
+              "kind": "object",
+              "fields": {
+                "name": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "screen": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "opens": {
+                  "kind": "text",
+                  "most": 300
+                }
+              }
+            }
+          },
+          "madeUp": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      },
+      "industries": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "lines": {
+            "kind": "record",
+            "keys": [
+              "automotiveParts",
+              "machining",
+              "plasticMoulding",
+              "packaging"
+            ],
+            "of": {
+              "kind": "text",
+              "most": 300
+            }
+          }
+        }
+      }
+    }
+  },
+  "home3": {
+    "kind": "object",
+    "fields": {
+      "trust": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "points": {
+            "kind": "list",
+            "of": {
+              "kind": "text",
+              "most": 300
+            },
+            "least": 1,
+            "most": 12
+          },
+          "strip": {
+            "kind": "list",
+            "of": {
+              "kind": "text",
+              "most": 300
+            },
+            "least": 1,
+            "most": 6
+          },
+          "stripName": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "start": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "steps": {
+            "kind": "list",
+            "of": {
+              "kind": "object",
+              "fields": {
+                "name": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "line": {
+                  "kind": "text",
+                  "most": 300
+                }
+              }
+            },
+            "least": 1,
+            "most": 6
+          }
+        }
+      },
+      "pricing": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "plans": {
+            "kind": "record",
+            "keys": [
+              "free",
+              "design",
+              "scale",
+              "enterprise"
+            ],
+            "of": {
+              "kind": "object",
+              "fields": {
+                "name": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "line": {
+                  "kind": "text",
+                  "most": 300
+                }
+              }
+            }
+          },
+          "per": {
+            "kind": "record",
+            "keys": [
+              "login",
+              "user",
+              "plant"
+            ],
+            "of": {
+              "kind": "text",
+              "most": 80
+            }
+          },
+          "priceNote": {
+            "kind": "text",
+            "most": 300
+          },
+          "setup": {
+            "kind": "text",
+            "most": 300
+          },
+          "from": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "questions": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "asked": {
+            "kind": "list",
+            "of": {
+              "kind": "object",
+              "fields": {
+                "question": {
+                  "kind": "text",
+                  "most": 300
+                },
+                "answer": {
+                  "kind": "text",
+                  "most": 300
+                }
+              }
+            },
+            "least": 1,
+            "most": 20
+          },
+          "seePlans": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "begin": {
+        "kind": "object",
+        "fields": {
+          "above": {
+            "kind": "text",
+            "most": 80
+          },
+          "heading": {
+            "kind": "pair",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      }
+    }
+  },
+  "legal": {
+    "kind": "object",
+    "fields": {
+      "accessibility": {
+        "kind": "object",
+        "fields": {
+          "description": {
+            "kind": "text",
+            "most": 300
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "parts": {
+            "kind": "list",
+            "of": {
+              "kind": "object",
+              "fields": {
+                "heading": {
+                  "kind": "text",
+                  "most": 300
+                },
+                "words": {
+                  "kind": "text",
+                  "most": 1200
+                }
+              }
+            },
+            "least": 1,
+            "most": 12
+          },
+          "gapsHeading": {
+            "kind": "text",
+            "most": 300
+          },
+          "film": {
+            "kind": "text",
+            "most": 300
+          },
+          "tell": {
+            "kind": "object",
+            "fields": {
+              "heading": {
+                "kind": "text",
+                "most": 300
+              },
+              "words": {
+                "kind": "text",
+                "most": 1200
+              }
+            }
+          },
+          "contact": {
+            "kind": "text",
+            "most": 80
+          },
+          "lastChecked": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      },
+      "security": {
+        "kind": "object",
+        "fields": {
+          "description": {
+            "kind": "text",
+            "most": 300
+          },
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "parts": {
+            "kind": "list",
+            "of": {
+              "kind": "object",
+              "fields": {
+                "heading": {
+                  "kind": "text",
+                  "most": 300
+                },
+                "words": {
+                  "kind": "text",
+                  "most": 1200
+                }
+              }
+            },
+            "least": 1,
+            "most": 12
+          }
+        }
+      }
+    }
+  },
+  "report": {
+    "kind": "object",
+    "fields": {
+      "above": {
+        "kind": "text",
+        "most": 80
+      },
+      "description": {
+        "kind": "text",
+        "most": 300
+      },
+      "fine": {
+        "kind": "text",
+        "most": 300
+      },
+      "app": {
+        "kind": "object",
+        "fields": {
+          "search": {
+            "kind": "text",
+            "most": 80
+          },
+          "userInitial": {
+            "kind": "text",
+            "most": 80
+          },
+          "userName": {
+            "kind": "text",
+            "most": 80
+          },
+          "path": {
+            "kind": "text",
+            "most": 80
+          },
+          "title": {
+            "kind": "text",
+            "most": 80
+          },
+          "job": {
+            "kind": "text",
+            "most": 80
+          },
+          "subtitle": {
+            "kind": "text",
+            "most": 300
+          },
+          "assignOwner": {
+            "kind": "text",
+            "most": 80
+          },
+          "print": {
+            "kind": "text",
+            "most": 80
+          },
+          "marginAsQuoted": {
+            "kind": "text",
+            "most": 80
+          },
+          "marginAsItRuns": {
+            "kind": "text",
+            "most": 80
+          },
+          "marginLost": {
+            "kind": "text",
+            "most": 80
+          },
+          "pointsBelow": {
+            "kind": "text",
+            "most": 80
+          },
+          "causesFound": {
+            "kind": "text",
+            "most": 80
+          },
+          "allFound": {
+            "kind": "text",
+            "most": 80
+          },
+          "open": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "columns": {
+        "kind": "object",
+        "fields": {
+          "cause": {
+            "kind": "text",
+            "most": 80
+          },
+          "asQuoted": {
+            "kind": "text",
+            "most": 80
+          },
+          "asItRan": {
+            "kind": "text",
+            "most": 80
+          },
+          "foundAt": {
+            "kind": "text",
+            "most": 80
+          },
+          "pointsLost": {
+            "kind": "text",
+            "most": 80
+          },
+          "rupeesLost": {
+            "kind": "text",
+            "most": 80
+          },
+          "owner": {
+            "kind": "text",
+            "most": 80
+          },
+          "status": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "beats": {
+        "kind": "object",
+        "fields": {
+          "asQuoted": {
+            "kind": "text",
+            "most": 80
+          },
+          "asQuotedLine": {
+            "kind": "text",
+            "most": 300
+          },
+          "gap": {
+            "kind": "text",
+            "most": 80
+          },
+          "asItRan": {
+            "kind": "text",
+            "most": 80
+          },
+          "asItRanLine": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      },
+      "gaps": {
+        "kind": "record",
+        "keys": [
+          "materialPrice",
+          "materialUsage",
+          "plantRunningCost",
+          "manHours",
+          "freight",
+          "rejection"
+        ],
+        "of": {
+          "kind": "object",
+          "fields": {
+            "quoted": {
+              "kind": "text",
+              "most": 80
+            },
+            "ran": {
+              "kind": "text",
+              "most": 80
+            },
+            "found": {
+              "kind": "text",
+              "most": 80
+            },
+            "owner": {
+              "kind": "text",
+              "most": 80
+            },
+            "say": {
+              "kind": "text",
+              "most": 300
+            }
+          }
+        }
+      }
+    }
+  },
+  "site": {
+    "kind": "object",
+    "fields": {
+      "name": {
+        "kind": "text",
+        "most": 80
+      },
+      "bar": {
+        "kind": "object",
+        "fields": {
+          "mainMenus": {
+            "kind": "text",
+            "most": 80
+          },
+          "menu": {
+            "kind": "text",
+            "most": 80
+          },
+          "close": {
+            "kind": "text",
+            "most": 80
+          },
+          "skipToContent": {
+            "kind": "text",
+            "most": 80
+          },
+          "signIn": {
+            "kind": "text",
+            "most": 80
+          },
+          "registerInterest": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "menus": {
+        "kind": "record",
+        "keys": [
+          "erp",
+          "design",
+          "industries",
+          "howItWorks",
+          "company",
+          "legal"
+        ],
+        "of": {
+          "kind": "text",
+          "most": 80
+        }
+      },
+      "destinations": {
+        "kind": "record",
+        "keys": [
+          "home",
+          "erp",
+          "businessCockpit",
+          "marketingAndSales",
+          "purchase",
+          "inventoryAndStores",
+          "production",
+          "quality",
+          "financeAndAccounts",
+          "invoicing",
+          "hrms",
+          "design",
+          "sevenSteps",
+          "packagingSimulation",
+          "film",
+          "handover",
+          "whatIsComing",
+          "automotiveParts",
+          "machining",
+          "plasticMoulding",
+          "packaging",
+          "margin",
+          "pointWorth",
+          "oneJob",
+          "screensByRole",
+          "builtToday",
+          "howYouStart",
+          "questions",
+          "trust",
+          "pricing",
+          "contact",
+          "privacy",
+          "terms",
+          "accessibility",
+          "reportSecurity"
+        ],
+        "of": {
+          "kind": "text",
+          "most": 80
+        }
+      },
+      "footer": {
+        "kind": "object",
+        "fields": {
+          "siteLinks": {
+            "kind": "text",
+            "most": 80
+          },
+          "closingLine": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "tags": {
+        "kind": "object",
+        "fields": {
+          "coming": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "units": {
+        "kind": "object",
+        "fields": {
+          "lakh": {
+            "kind": "text",
+            "most": 80
+          },
+          "crore": {
+            "kind": "text",
+            "most": 80
+          },
+          "excludingGst": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      },
+      "months": {
+        "kind": "list",
+        "of": {
+          "kind": "text",
+          "most": 80
+        },
+        "least": 12,
+        "most": 12
+      },
+      "monthsInFull": {
+        "kind": "list",
+        "of": {
+          "kind": "text",
+          "most": 80
+        },
+        "least": 12,
+        "most": 12
+      },
+      "home": {
+        "kind": "object",
+        "fields": {
+          "description": {
+            "kind": "text",
+            "most": 300
+          }
+        }
+      },
+      "notFound": {
+        "kind": "object",
+        "fields": {
+          "title": {
+            "kind": "text",
+            "most": 80
+          },
+          "back": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      }
+    }
+  },
+  "terms": {
+    "kind": "object",
+    "fields": {
+      "description": {
+        "kind": "text",
+        "most": 300
+      },
+      "heading": {
+        "kind": "text",
+        "most": 300
+      },
+      "sections": {
+        "kind": "list",
+        "of": {
+          "kind": "object",
+          "fields": {
+            "heading": {
+              "kind": "text",
+              "most": 300
+            },
+            "lead": {
+              "kind": "optional",
+              "of": {
+                "kind": "text",
+                "most": 1200
+              }
+            },
+            "clauses": {
+              "kind": "list",
+              "of": {
+                "kind": "object",
+                "fields": {
+                  "title": {
+                    "kind": "optional",
+                    "of": {
+                      "kind": "text",
+                      "most": 300
+                    }
+                  },
+                  "term": {
+                    "kind": "optional",
+                    "of": {
+                      "kind": "text",
+                      "most": 300
+                    }
+                  },
+                  "text": {
+                    "kind": "optional",
+                    "of": {
+                      "kind": "text",
+                      "most": 1200
+                    }
+                  },
+                  "points": {
+                    "kind": "optional",
+                    "of": {
+                      "kind": "list",
+                      "of": {
+                        "kind": "text",
+                        "most": 1200
+                      },
+                      "least": 1,
+                      "most": 20
+                    }
+                  }
+                }
+              },
+              "least": 1,
+              "most": 30
+            }
+          }
+        },
+        "least": 1,
+        "most": 30
+      },
+      "disputes": {
+        "kind": "object",
+        "fields": {
+          "arbitration": {
+            "kind": "object",
+            "fields": {
+              "heading": {
+                "kind": "text",
+                "most": 300
+              },
+              "lead": {
+                "kind": "optional",
+                "of": {
+                  "kind": "text",
+                  "most": 1200
+                }
+              },
+              "clauses": {
+                "kind": "list",
+                "of": {
+                  "kind": "object",
+                  "fields": {
+                    "title": {
+                      "kind": "optional",
+                      "of": {
+                        "kind": "text",
+                        "most": 300
+                      }
+                    },
+                    "term": {
+                      "kind": "optional",
+                      "of": {
+                        "kind": "text",
+                        "most": 300
+                      }
+                    },
+                    "text": {
+                      "kind": "optional",
+                      "of": {
+                        "kind": "text",
+                        "most": 1200
+                      }
+                    },
+                    "points": {
+                      "kind": "optional",
+                      "of": {
+                        "kind": "list",
+                        "of": {
+                          "kind": "text",
+                          "most": 1200
+                        },
+                        "least": 1,
+                        "most": 20
+                      }
+                    }
+                  }
+                },
+                "least": 1,
+                "most": 30
+              }
+            }
+          },
+          "courts": {
+            "kind": "object",
+            "fields": {
+              "heading": {
+                "kind": "text",
+                "most": 300
+              },
+              "lead": {
+                "kind": "optional",
+                "of": {
+                  "kind": "text",
+                  "most": 1200
+                }
+              },
+              "clauses": {
+                "kind": "list",
+                "of": {
+                  "kind": "object",
+                  "fields": {
+                    "title": {
+                      "kind": "optional",
+                      "of": {
+                        "kind": "text",
+                        "most": 300
+                      }
+                    },
+                    "term": {
+                      "kind": "optional",
+                      "of": {
+                        "kind": "text",
+                        "most": 300
+                      }
+                    },
+                    "text": {
+                      "kind": "optional",
+                      "of": {
+                        "kind": "text",
+                        "most": 1200
+                      }
+                    },
+                    "points": {
+                      "kind": "optional",
+                      "of": {
+                        "kind": "list",
+                        "of": {
+                          "kind": "text",
+                          "most": 1200
+                        },
+                        "least": 1,
+                        "most": 20
+                      }
+                    }
+                  }
+                },
+                "least": 1,
+                "most": 30
+              }
+            }
+          }
+        }
+      },
+      "closing": {
+        "kind": "object",
+        "fields": {
+          "heading": {
+            "kind": "text",
+            "most": 300
+          },
+          "lead": {
+            "kind": "optional",
+            "of": {
+              "kind": "text",
+              "most": 1200
+            }
+          },
+          "clauses": {
+            "kind": "list",
+            "of": {
+              "kind": "object",
+              "fields": {
+                "title": {
+                  "kind": "optional",
+                  "of": {
+                    "kind": "text",
+                    "most": 300
+                  }
+                },
+                "term": {
+                  "kind": "optional",
+                  "of": {
+                    "kind": "text",
+                    "most": 300
+                  }
+                },
+                "text": {
+                  "kind": "optional",
+                  "of": {
+                    "kind": "text",
+                    "most": 1200
+                  }
+                },
+                "points": {
+                  "kind": "optional",
+                  "of": {
+                    "kind": "list",
+                    "of": {
+                      "kind": "text",
+                      "most": 1200
+                    },
+                    "least": 1,
+                    "most": 20
+                  }
+                }
+              }
+            },
+            "least": 1,
+            "most": 30
+          }
+        }
+      },
+      "blank": {
+        "kind": "text",
+        "most": 80
+      },
+      "lastChanged": {
+        "kind": "text",
+        "most": 300
+      }
+    }
+  },
+  "settings": {
+    "kind": "object",
+    "fields": {
+      "terms": {
+        "kind": "object",
+        "fields": {
+          "details": {
+            "kind": "record",
+            "keys": [
+              "company",
+              "office",
+              "gstin",
+              "cloud",
+              "servicesList",
+              "afterGrace",
+              "afterDesign",
+              "invoiceTo",
+              "exportDays",
+              "backupDays",
+              "city",
+              "grievanceOfficer",
+              "grievanceMailbox"
+            ],
+            "of": {
+              "kind": "blankable",
+              "of": {
+                "kind": "text",
+                "most": 300
+              }
+            }
+          },
+          "disputes": {
+            "kind": "object",
+            "fields": {
+              "form": {
+                "kind": "choice",
+                "options": [
+                  "arbitration",
+                  "courts"
+                ]
+              },
+              "ruled": {
+                "kind": "flag"
+              }
+            }
+          },
+          "version": {
+            "kind": "blankable",
+            "of": {
+              "kind": "text",
+              "most": 80
+            }
+          },
+          "changed": {
+            "kind": "blankable",
+            "of": {
+              "kind": "month",
+              "from": 2026,
+              "to": 2100
+            }
+          }
+        }
+      },
+      "privacy": {
+        "kind": "object",
+        "fields": {
+          "changed": {
+            "kind": "month",
+            "from": 2026,
+            "to": 2100
+          }
+        }
+      }
+    }
+  }
+}
