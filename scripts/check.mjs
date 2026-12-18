@@ -3,7 +3,9 @@
 // the files named below; every words file is a JSON object whose every text is
 // plain; and settings.json, the facts and dates the Terms and the privacy notice
 // name (BO-3a), holds only plain texts, whole numbers, true or false, and null
-// for a fact still to be given. The full check is the website's: its reader holds
+// for a fact still to be given; and shapes.json, the website's rules for every
+// file written out as data for the editor (BO-3b), holds only plain texts and
+// whole numbers. The full check is the website's: its reader holds
 // each file to its shape (which fields, how many, how long, which values), and a
 // new version of this repository reaches the website only as a pull request
 // there, where every check runs again. The website reads these files as data and
@@ -16,10 +18,24 @@ import { fileURLToPath } from 'node:url';
 
 const WORDS = ['desks', 'form', 'home', 'home2', 'home3', 'legal', 'report', 'site', 'terms'];
 const SETTINGS = 'settings.json';
+// Written by the website (`npm run shapes` there), whose tests hold it to the website's own rules;
+// read by the editor (ixsoul-admin).
+const SHAPES = 'shapes.json';
 const ALLOWED = new Set([
   '.github/dependabot.yml', '.github/workflows/check.yml', '.nvmrc', 'README.md', 'scripts/check.mjs',
-  'tests/check.test.mjs', SETTINGS, ...WORDS.map((name) => `en/${name}.json`),
+  'tests/check.test.mjs', SETTINGS, SHAPES, ...WORDS.map((name) => `en/${name}.json`),
 ]);
+// What each kind of file may hold besides objects, lists and texts, and how a fault names it.
+const OTHER_VALUES = {
+  words: { allows: () => false, says: 'text, a list or a set of named fields' },
+  settings: {
+    allows: (value) => value === null || typeof value === 'boolean' || Number.isSafeInteger(value),
+    says: 'text, a whole number, true, false, null, a list or a set of named fields',
+  },
+  shapes: {
+    allows: (value) => Number.isSafeInteger(value), says: 'text, a whole number, a list or a set of named fields',
+  },
+};
 // The same characters the website's reader refuses (form/lib/text.mjs in ixsoul-website): control
 // characters, the marks that turn writing right to left, and unseen marks, spaces and tag characters.
 // The two joiners Indian scripts need, U+200C and U+200D, are allowed. The website's tests read this list
@@ -43,22 +59,20 @@ export function textFaults(text, at) {
 }
 
 /**
- * Every fault of a value read from a words file: texts are checked, and nothing but objects, lists and
- * texts. In the settings (`facts` true), a value may also be a whole number, true or false, or null.
+ * Every fault of a value read from a file of the `kind` named in OTHER_VALUES: texts are checked; besides
+ * objects, lists and texts, only the values that kind allows.
  */
-function faultsOf(value, at, facts = false) {
+function faultsOf(value, at, kind) {
   if (typeof value === 'string') return textFaults(value, at);
-  if (Array.isArray(value)) return value.flatMap((item, i) => faultsOf(item, `${at}[${i}]`, facts));
+  if (Array.isArray(value)) return value.flatMap((item, i) => faultsOf(item, `${at}[${i}]`, kind));
   if (typeof value === 'object' && value !== null) {
-    return Object.entries(value).flatMap(([key, item]) => faultsOf(item, `${at}.${key}`, facts));
+    return Object.entries(value).flatMap(([key, item]) => faultsOf(item, `${at}.${key}`, kind));
   }
-  if (facts && (value === null || typeof value === 'boolean' || Number.isSafeInteger(value))) return [];
-  return [facts ? `${at}: should be text, a whole number, true, false, null, a list or a set of named fields`
-    : `${at}: should be text, a list or a set of named fields`];
+  return OTHER_VALUES[kind].allows(value) ? [] : [`${at}: should be ${OTHER_VALUES[kind].says}`];
 }
 
 /** The faults of one JSON file of the repository, read from `root`. */
-function fileFaults(root, file, facts) {
+function fileFaults(root, file, kind) {
   let value;
   try {
     value = JSON.parse(fs.readFileSync(`${root}/${file}`, 'utf8'));
@@ -68,7 +82,7 @@ function fileFaults(root, file, facts) {
   if (typeof value !== 'object' || value === null || Array.isArray(value)) {
     return [`${file}: should be a set of named fields`];
   }
-  return faultsOf(value, file, facts);
+  return faultsOf(value, file, kind);
 }
 
 /** Every fault of the repository as git holds it in this folder. */
@@ -77,9 +91,10 @@ export function repositoryFaults(root = '.') {
   const faults = files.filter((file) => !ALLOWED.has(file)).map((file) => `${file}: is not a file of this repository`);
   faults.push(...[...ALLOWED].filter((file) => !files.includes(file)).map((file) => `${file}: is missing`));
   for (const file of WORDS.map((name) => `en/${name}.json`)) {
-    if (files.includes(file)) faults.push(...fileFaults(root, file, false));
+    if (files.includes(file)) faults.push(...fileFaults(root, file, 'words'));
   }
-  if (files.includes(SETTINGS)) faults.push(...fileFaults(root, SETTINGS, true));
+  if (files.includes(SETTINGS)) faults.push(...fileFaults(root, SETTINGS, 'settings'));
+  if (files.includes(SHAPES)) faults.push(...fileFaults(root, SHAPES, 'shapes'));
   return faults;
 }
 
@@ -90,5 +105,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.error(`The words do not pass:\n  ${faults.join('\n  ')}`);
     process.exit(1);
   }
-  console.log(`ok  ${WORDS.length} words files and the settings, each one read; nothing else in the repository`);
+  console.log(`ok  ${WORDS.length} words files, the settings and the shapes, each one read; `
+    + 'nothing else in the repository');
 }
