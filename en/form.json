@@ -25,11 +25,13 @@
     "name": "Your name",
     "company": "Company",
     "phone": "Phone",
+    "alternate": "Alternate phone",
     "email": "Work email",
-    "city": "City",
     "industry": "What you make",
-    "interest": "What you want to see",
-    "plants": "Plants",
+    "state": "State",
+    "district": "District",
+    "city": "City",
+    "address": "Address",
     "message": "Message",
     "ask": "What you ask",
     "details": "Details"
@@ -44,19 +46,8 @@
       "packaging": "Packaging",
       "other": "Something else"
     },
-    "interest": {
-      "erp": "IxSoul ERP",
-      "design": "Designing Software",
-      "simulation": "Packaging Simulation",
-      "invoicing": "Invoicing",
-      "hrms": "HRMS",
-      "certifications": "Certifications",
-      "unsure": "Not sure yet"
-    },
-    "plants": {
-      "one": "1",
-      "few": "2 to 5",
-      "many": "More than 5"
+    "state": {
+      "outside": "Outside India"
     },
     "ask": {
       "see": "See what you hold",
@@ -76,6 +67,7 @@
     "empty": "Please fill this in.",
     "email": "Please enter an email address, such as name@company.com.",
     "phone": "Please use digits only, with + or - if needed.",
+    "other": "Please give a number other than the phone above.",
     "choose": "Please choose one.",
     "tick": "Please tick the box above so that we may reply to you.",
     "notSent": "Your message could not be sent. Please try again in a minute."
@@ -98,7 +90,7 @@
       },
       {
         "heading": "What we collect",
-        "words": "Only what you type into our forms: your name, company, city, phone, work email, what you make, what you want to see, the number of plants, and your message. The website sets no cookies, keeps nothing in your browser, and does not track you."
+        "words": "Only what you enter in our forms: your name, company, phone and alternate phone, work email, state, district, city, address, what you make, and your message. The website sets no cookies, keeps nothing in your browser, and does not track you."
       },
       {
         "heading": "Why",
