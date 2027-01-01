@@ -1,0 +1,80 @@
+{
+  "erp": {
+    "description": "IxSoul ERP, for manufacturers: every desk of the factory, from the quotation to the payment, on one record.",
+    "seeBuilt": "See what is built today",
+    "modules": {
+      "businessCockpit": "Sales, margin, cash and what needs a decision today will stand on one screen, for one plant or for all of them.",
+      "marketingAndSales": "A quotation will be costed from your own machines, material and waste, and will wait for approval when it falls below your margin floor.",
+      "purchase": "Supplier prices will be compared side by side, orders approved by value limit, and the order, the receipt and the bill matched before payment.",
+      "inventoryAndStores": "Material will be received, put away and issued to a job by scan, oldest first, with a stock of its own for every store.",
+      "production": "Each shift will be entered from a phone, with downtime and waste recorded by cause, so a job's margin moves as the job does.",
+      "quality": "Incoming material and finished goods will be tested against their limits, and every complaint followed to its corrective action.",
+      "maintenance": "Preventive checks, breakdowns and the cost of each running hour will be kept machine by machine.",
+      "logistics": "Each load will leave with its packing list, delivery challan and e-way bill, and its proof of delivery will be followed until it is back.",
+      "financeAndAccounts": "Every document of the factory will post its own entry, and the bank, the parties and GST will be matched against the books.",
+      "invoicing": "The GST tax invoice will be raised from the dispatch, and posted to the books in the same step.",
+      "hrms": "Employee records, warnings, ID cards and the employee directory work today. Attendance and the pay run are coming.",
+      "certifications": "Each certificate will be kept with its scope and its expiry date, and its records found in one search.",
+      "portals": "A customer will follow an order and approve artwork; a supplier will see orders and payments. Part of the Enterprise plan.",
+      "legalAndCompliance": "Licences, contracts and filings will stand in one calendar, each with the person responsible for it.",
+      "organisationAndControl": "Companies, plants, roles, requests and approvals work today, and every change is kept with a name."
+    }
+  },
+  "design": {
+    "description": "IxSoul Design: packaging designed round your part, with its fit, its weights and its drawing, ready to make.",
+    "line": "Start from your part's size. Its packing is designed round it, checked for fit, and frozen before the part itself is made.",
+    "anyIndustry": "For any product that has to be packed and sent, in any industry.",
+    "steps": {
+      "yourPart": "Give the length, width and height of your part, and its weight.",
+      "insertsRoundIt": "Separators and divider meshes hold each part in its place.",
+      "theBox": "Choose a box style and a board; the inside is worked out from what it has to hold.",
+      "packPattern": "See how many parts go in, and how they lie.",
+      "pallet": "The boxes will be laid out on the pallet, layer by layer.",
+      "container": "The pallets will be laid out in the container.",
+      "readyToMake": "The design is frozen with its sizes and its weights, and nothing in it changes without a new revision."
+    },
+    "simulation": {
+      "heading": "Try the packing before you make it.",
+      "line": "The pack pattern works today. The pallet, the container and the check of the packed stack are coming. Strength figures will be indicative, each with its test standard named."
+    },
+    "handover": {
+      "heading": "One design. No typing it again.",
+      "line": "The frozen design will go to the ERP with its part number, its sizes, its material and its weights, so the quotation, the purchase and the job card start from the same figures."
+    },
+    "coming": {
+      "heading": "Planned, and marked so.",
+      "list": [
+        "Your part's own 3D shape and drawing",
+        "A cavity shaped to the part",
+        "The pallet",
+        "The container",
+        "Packaging validation"
+      ]
+    }
+  },
+  "builtToday": {
+    "description": "What is built and working in IxSoul today, and what is still coming.",
+    "heading": "What works today.",
+    "line": "Only what is built stands on this page. Everything else on this website is marked Coming.",
+    "erp": [
+      "Company and plants",
+      "Employee records, warnings and ID cards",
+      "Roles and logins",
+      "Requests and approvals",
+      "Employee directory",
+      "Settings"
+    ],
+    "design": [
+      "Your part, by its size",
+      "Inserts round it",
+      "The box",
+      "Pack pattern",
+      "Ready to make",
+      "The drawing sheet",
+      "The weights"
+    ],
+    "asOf": "As of {month} {year}.",
+    "madeUp": "Real screens of IxSoul, with made-up figures from a sample company.",
+    "missing": "Something you need is not here yet? Tell us."
+  }
+}

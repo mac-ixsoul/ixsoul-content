@@ -16,7 +16,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-const WORDS = ['desks', 'form', 'home', 'home2', 'home3', 'legal', 'report', 'site', 'terms'];
+const WORDS = ['desks', 'form', 'home', 'home2', 'home3', 'legal', 'products', 'report', 'site', 'terms'];
 const SETTINGS = 'settings.json';
 // Written by the website (`npm run shapes` there), whose tests hold it to the website's own rules;
 // read by the editor (ixsoul-admin).

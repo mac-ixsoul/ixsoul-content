@@ -1198,6 +1198,172 @@
       }
     }
   },
+  "products": {
+    "kind": "object",
+    "fields": {
+      "erp": {
+        "kind": "object",
+        "fields": {
+          "description": {
+            "kind": "text",
+            "most": 300
+          },
+          "seeBuilt": {
+            "kind": "text",
+            "most": 80
+          },
+          "modules": {
+            "kind": "record",
+            "keys": [
+              "businessCockpit",
+              "marketingAndSales",
+              "purchase",
+              "inventoryAndStores",
+              "production",
+              "quality",
+              "maintenance",
+              "logistics",
+              "financeAndAccounts",
+              "invoicing",
+              "hrms",
+              "certifications",
+              "portals",
+              "legalAndCompliance",
+              "organisationAndControl"
+            ],
+            "of": {
+              "kind": "text",
+              "most": 300
+            }
+          }
+        }
+      },
+      "design": {
+        "kind": "object",
+        "fields": {
+          "description": {
+            "kind": "text",
+            "most": 300
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "anyIndustry": {
+            "kind": "text",
+            "most": 300
+          },
+          "steps": {
+            "kind": "record",
+            "keys": [
+              "yourPart",
+              "insertsRoundIt",
+              "theBox",
+              "packPattern",
+              "pallet",
+              "container",
+              "readyToMake"
+            ],
+            "of": {
+              "kind": "text",
+              "most": 300
+            }
+          },
+          "simulation": {
+            "kind": "object",
+            "fields": {
+              "heading": {
+                "kind": "text",
+                "most": 80
+              },
+              "line": {
+                "kind": "text",
+                "most": 300
+              }
+            }
+          },
+          "handover": {
+            "kind": "object",
+            "fields": {
+              "heading": {
+                "kind": "text",
+                "most": 80
+              },
+              "line": {
+                "kind": "text",
+                "most": 300
+              }
+            }
+          },
+          "coming": {
+            "kind": "object",
+            "fields": {
+              "heading": {
+                "kind": "text",
+                "most": 80
+              },
+              "list": {
+                "kind": "list",
+                "of": {
+                  "kind": "text",
+                  "most": 80
+                },
+                "least": 1,
+                "most": 12
+              }
+            }
+          }
+        }
+      },
+      "builtToday": {
+        "kind": "object",
+        "fields": {
+          "description": {
+            "kind": "text",
+            "most": 300
+          },
+          "heading": {
+            "kind": "text",
+            "most": 80
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
+          },
+          "erp": {
+            "kind": "list",
+            "of": {
+              "kind": "text",
+              "most": 80
+            },
+            "least": 1,
+            "most": 20
+          },
+          "design": {
+            "kind": "list",
+            "of": {
+              "kind": "text",
+              "most": 80
+            },
+            "least": 1,
+            "most": 20
+          },
+          "asOf": {
+            "kind": "text",
+            "most": 80
+          },
+          "madeUp": {
+            "kind": "text",
+            "most": 300
+          },
+          "missing": {
+            "kind": "text",
+            "most": 80
+          }
+        }
+      }
+    }
+  },
   "report": {
     "kind": "object",
     "fields": {
@@ -1553,6 +1719,19 @@
           "back": {
             "kind": "text",
             "most": 80
+          }
+        }
+      },
+      "pageFailed": {
+        "kind": "object",
+        "fields": {
+          "title": {
+            "kind": "text",
+            "most": 80
+          },
+          "line": {
+            "kind": "text",
+            "most": 300
           }
         }
       }

@@ -99,5 +99,9 @@
   "notFound": {
     "title": "Page not found",
     "back": "Back to IxSoul"
+  },
+  "pageFailed": {
+    "title": "Something went wrong",
+    "line": "This page could not be shown. Please load it again."
   }
 }
